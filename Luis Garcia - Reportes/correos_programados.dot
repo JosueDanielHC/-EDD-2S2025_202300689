@@ -1,0 +1,5 @@
+digraph CorreosProgramados {
+rankdir=LR;
+node [shape=box, fontsize=10];
+// No hay correos programados para este usuario
+}

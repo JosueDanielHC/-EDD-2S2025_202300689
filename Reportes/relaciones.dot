@@ -1,0 +1,15 @@
+digraph Relaciones {
+node [shape=ellipse, style=filled, color=lightyellow, fontsize=10];
+U1 [label="lgarcia@edd.com"];
+U2 [label="mitzep@edd.com"];
+U3 [label="gkroah-hartman@edd.com"];
+U4 [label="mshuttleworth@edd.com"];
+U5 [label="smejia@edd.com"];
+U6 [label="bfox@edd.com"];
+U7 [label="jcorbet@edd.com"];
+U8 [label="ksandler@edd.com"];
+U9 [label="mbaker@edd.com"];
+U10 [label="imurdock@edd.com"];
+U1 -> U2 [label="0"];
+U2 -> U3 [label="1"];
+}

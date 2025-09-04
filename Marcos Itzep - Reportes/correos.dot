@@ -1,0 +1,8 @@
+digraph Correos {
+rankdir=LR;
+node [shape=box, fontsize=10];
+N1 [label="ID: 3\nRemitente: mitzep@edd.com\nEstado: NL\nProgramado: No\nAsunto: normalito1\nFecha: 09/03/2025\nMensaje: mmmmm"];
+N2 [label="ID: 4\nRemitente: mitzep@edd.com\nEstado: NL\nProgramado: No\nAsunto: sisisi\nFecha: 09/03/2025\nMensaje: mslamsas"];
+N1 -> N2;
+N2 -> N1;
+}

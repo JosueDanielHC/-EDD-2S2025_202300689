@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="EDDMail.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="25"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazlogin.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazLogin"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazLogin"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="estructuras.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="26"/>
+        <TopLine Value="137"/>
+        <CursorPos X="9" Y="151"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="usuarios.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="27"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="contactos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="22"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="correos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="23"/>
+        <TopLine Value="224"/>
+        <CursorPos Y="239"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="papeleras.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="28"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="correosprogramados.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="24"/>
+        <TopLine Value="173"/>
+        <CursorPos Y="188"/>
+        <UsageCount Value="91"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazroot.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazRoot"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazRoot"/>
+        <EditorIndex Value="17"/>
+        <TopLine Value="158"/>
+        <CursorPos X="3" Y="160"/>
+        <UsageCount Value="85"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazusuario.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazUsuario"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazUsuario"/>
+        <EditorIndex Value="20"/>
+        <TopLine Value="197"/>
+        <CursorPos X="8" Y="210"/>
+        <UsageCount Value="84"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazvercorreo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormVerCorreo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazVerCorreo"/>
+        <EditorIndex Value="21"/>
+        <TopLine Value="110"/>
+        <CursorPos Y="124"/>
+        <UsageCount Value="82"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazenviarcorreo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazEnviarCorreo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazEnviarCorreo"/>
+        <EditorIndex Value="14"/>
+        <UsageCount Value="82"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazpapelera.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazPapelera"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazPapelera"/>
+        <EditorIndex Value="15"/>
+        <TopLine Value="87"/>
+        <CursorPos X="3" Y="89"/>
+        <UsageCount Value="81"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazbuscarenpapelera.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazBuscarenPapelera"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazBuscarenPapelera"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="112"/>
+        <CursorPos Y="126"/>
+        <UsageCount Value="79"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazprogramarcorreo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazProgramarCorreo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazProgramarCorreo"/>
+        <EditorIndex Value="16"/>
+        <UsageCount Value="79"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazcorreosprogramados.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazCorreosProgramados"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazCorreosProgramados"/>
+        <EditorIndex Value="7"/>
+        <TopLine Value="151"/>
+        <CursorPos Y="166"/>
+        <UsageCount Value="78"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazagregarcontacto.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazAgregarContacto"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazAgregarContacto"/>
+        <EditorIndex Value="2"/>
+        <UsageCount Value="78"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazcontactos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazContactos"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazContactos"/>
+        <EditorIndex Value="6"/>
+        <UsageCount Value="77"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazactualizarperfil.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazActualizarPerfil"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazActualizarPerfil"/>
+        <EditorIndex Value="1"/>
+        <UsageCount Value="76"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazagregarusuario.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazAgregarUsuario"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazAgregarUsuario"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="51"/>
+        <CursorPos X="3" Y="57"/>
+        <UsageCount Value="76"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="reportesusuario.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="18"/>
+        <TopLine Value="358"/>
+        <CursorPos Y="373"/>
+        <UsageCount Value="46"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="reportesroot.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="19"/>
+        <TopLine Value="166"/>
+        <CursorPos Y="181"/>
+        <UsageCount Value="46"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazcomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormComunidades"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazComunidades"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="259"/>
+        <CursorPos Y="269"/>
+        <UsageCount Value="28"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="listausuarioscomunidad.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="ListaUsuariosComunidad"/>
+        <EditorIndex Value="9"/>
+        <TopLine Value="173"/>
+        <CursorPos Y="185"/>
+        <UsageCount Value="28"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="listacomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="ListaComunidades"/>
+        <EditorIndex Value="10"/>
+        <TopLine Value="49"/>
+        <CursorPos X="5" Y="301"/>
+        <UsageCount Value="28"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="globalcomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="GlobalComunidades"/>
+        <EditorIndex Value="11"/>
+        <TopLine Value="50"/>
+        <CursorPos Y="65"/>
+        <UsageCount Value="28"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cargadorjsoncomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="CargadorJSONComunidades"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="12"/>
+        <TopLine Value="110"/>
+        <CursorPos Y="125"/>
+        <UsageCount Value="28"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="reportescomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="13"/>
+        <TopLine Value="158"/>
+        <UsageCount Value="28"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="/usr/share/lazarus/4.2.0/lcl/include/customform.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="2273"/>
+        <CursorPos X="11" Y="2289"/>
+        <UsageCount Value="3"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazbandejadeentrada.pas"/>
+        <ComponentName Value="FormInterfazBandejadeEntrada"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazBandejadeEntrada"/>
+        <EditorIndex Value="4"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="/usr/share/lazarus/4.2.0/lcl/include/control.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="4001"/>
+        <CursorPos Y="4010"/>
+        <UsageCount Value="7"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="reportesroot.pas"/>
+        <Caret Line="29" TopLine="21"/>
+      </Position>
+      <Position>
+        <Filename Value="reportesusuario.pas"/>
+        <Caret Line="195" TopLine="183"/>
+      </Position>
+      <Position>
+        <Filename Value="reportesusuario.pas"/>
+        <Caret Line="199"/>
+      </Position>
+      <Position>
+        <Filename Value="reportesroot.pas"/>
+        <Caret Line="79" TopLine="73"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazusuario.pas"/>
+      </Position>
+      <Position>
+        <Filename Value="reportesusuario.pas"/>
+        <Caret Line="312" TopLine="300"/>
+      </Position>
+      <Position>
+        <Filename Value="reportesusuario.pas"/>
+        <Caret Line="377" TopLine="365"/>
+      </Position>
+      <Position>
+        <Filename Value="reportesusuario.pas"/>
+        <Caret Line="373" TopLine="361"/>
+      </Position>
+      <Position>
+        <Filename Value="reportesroot.pas"/>
+        <Caret Line="61" Column="34" TopLine="54"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcorreosprogramados.pas"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcorreosprogramados.pas"/>
+        <Caret Line="167" TopLine="157"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcorreosprogramados.pas"/>
+        <Caret Line="169"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazroot.pas"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazroot.pas"/>
+        <Caret Line="112" Column="8" TopLine="102"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="188" TopLine="178"/>
+      </Position>
+      <Position>
+        <Filename Value="reportescomunidades.pas"/>
+        <Caret Line="164" TopLine="152"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="49" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="15" Column="5" TopLine="10"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="21" Column="5"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazroot.pas"/>
+        <Caret Line="6" Column="21"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazroot.pas"/>
+        <Caret Line="172" TopLine="162"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazroot.pas"/>
+        <Caret Line="97" Column="3" TopLine="95"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="206" TopLine="196"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="171" Column="3" TopLine="169"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="74" Column="3" TopLine="72"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="145" Column="3" TopLine="141"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="182" Column="3" TopLine="180"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="90" Column="3" TopLine="85"/>
+      </Position>
+      <Position>
+        <Filename Value="interfazcomunidades.pas"/>
+        <Caret Line="269" TopLine="259"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

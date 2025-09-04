@@ -1,0 +1,16 @@
+digraph Contactos {
+rankdir=LR;
+node [shape=record, fontsize=10];
+C1 [label="ID: 2\nNombre: Marcos Itzep\nUsuario: mitzep\nEmail: mitzep@edd.com\nTelefono: 87654321"];
+C2 [label="ID: 4\nNombre: Mark Shuttleworth\nUsuario: mshuttleworth\nEmail: mshuttleworth@edd.com\nTelefono: 76018423"];
+C3 [label="ID: 5\nNombre: Steven Mejia\nUsuario: smejia\nEmail: smejia@edd.com\nTelefono: 23419875"];
+C4 [label="ID: 6\nNombre: Brian Fox\nUsuario: bfox\nEmail: bfox@edd.com\nTelefono: 64578231"];
+C1 -> C2;
+C1 -> C4;
+C2 -> C3;
+C2 -> C1;
+C3 -> C4;
+C3 -> C2;
+C4 -> C1;
+C4 -> C3;
+}

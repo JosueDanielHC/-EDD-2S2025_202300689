@@ -1,0 +1,7 @@
+digraph CorreosProgramados {
+rankdir=LR;
+node [shape=box, fontsize=10];
+Q1 [label="ID: 200\nRemitente: gkroah-hartman@edd.com\nEstado: Programado\nProgramado: Si\nAsunto: programado\nFecha: 05/09/2026 09:30:00 AM\nMensaje: Memo1"];
+Q2 [label="ID: 201\nRemitente: lgarcia@edd.com\nEstado: Programado\nProgramado: Si\nAsunto: holaa\nFecha: 05/09/2026 09:30:00 AM\nMensaje: este es programado"];
+Q1 -> Q2;
+}

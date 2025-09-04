@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectOptions>
+    <Version Value="12"/>
+    <General>
+      <SessionStorage Value="InProjectDir"/>
+      <Title Value="EDDMail"/>
+      <Scaled Value="True"/>
+      <ResourceType Value="res"/>
+      <UseXPManifest Value="True"/>
+      <XPManifest>
+        <DpiAware Value="True"/>
+      </XPManifest>
+      <Icon Value="0"/>
+    </General>
+    <BuildModes>
+      <Item Name="Default" Default="True"/>
+    </BuildModes>
+    <PublishOptions>
+      <Version Value="2"/>
+      <UseFileFilters Value="True"/>
+    </PublishOptions>
+    <RunParams>
+      <FormatVersion Value="2"/>
+    </RunParams>
+    <RequiredPackages>
+      <Item>
+        <PackageName Value="DateTimeCtrlsDsgn"/>
+      </Item>
+      <Item>
+        <PackageName Value="DateTimeCtrls"/>
+      </Item>
+      <Item>
+        <PackageName Value="LCL"/>
+      </Item>
+    </RequiredPackages>
+    <Units>
+      <Unit>
+        <Filename Value="EDDMail.lpr"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazlogin.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazLogin"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazLogin"/>
+      </Unit>
+      <Unit>
+        <Filename Value="estructuras.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="usuarios.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="contactos.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="correos.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="papeleras.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="correosprogramados.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazroot.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazRoot"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazRoot"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazusuario.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazUsuario"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazUsuario"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazvercorreo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormVerCorreo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazVerCorreo"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazenviarcorreo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazEnviarCorreo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazEnviarCorreo"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazpapelera.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazPapelera"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazPapelera"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazbuscarenpapelera.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazBuscarenPapelera"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazBuscarenPapelera"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazprogramarcorreo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazProgramarCorreo"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazProgramarCorreo"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazcorreosprogramados.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazCorreosProgramados"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazCorreosProgramados"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazagregarcontacto.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazAgregarContacto"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazAgregarContacto"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazcontactos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazContactos"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazContactos"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazactualizarperfil.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazActualizarPerfil"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazActualizarPerfil"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazagregarusuario.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormInterfazAgregarUsuario"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazAgregarUsuario"/>
+      </Unit>
+      <Unit>
+        <Filename Value="reportesusuario.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="reportesroot.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interfazcomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormComunidades"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="InterfazComunidades"/>
+      </Unit>
+      <Unit>
+        <Filename Value="listausuarioscomunidad.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="ListaUsuariosComunidad"/>
+      </Unit>
+      <Unit>
+        <Filename Value="listacomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="ListaComunidades"/>
+      </Unit>
+      <Unit>
+        <Filename Value="globalcomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="GlobalComunidades"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cargadorjsoncomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="CargadorJSONComunidades"/>
+      </Unit>
+      <Unit>
+        <Filename Value="reportescomunidades.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+    </Units>
+  </ProjectOptions>
+  <CompilerOptions>
+    <Version Value="11"/>
+    <Target>
+      <Filename Value="EDDMail"/>
+    </Target>
+    <SearchPaths>
+      <IncludeFiles Value="$(ProjOutDir)"/>
+      <UnitOutputDirectory Value="lib/$(TargetCPU)-$(TargetOS)"/>
+    </SearchPaths>
+    <Linking>
+      <Debugging>
+        <DebugInfoType Value="dsDwarf3"/>
+      </Debugging>
+      <Options>
+        <Win32>
+          <GraphicApplication Value="True"/>
+        </Win32>
+      </Options>
+    </Linking>
+  </CompilerOptions>
+  <Debugging>
+    <Exceptions>
+      <Item>
+        <Name Value="EAbort"/>
+      </Item>
+      <Item>
+        <Name Value="ECodetoolError"/>
+      </Item>
+      <Item>
+        <Name Value="EFOpenError"/>
+      </Item>
+    </Exceptions>
+  </Debugging>
+</CONFIG>

@@ -1,0 +1,5 @@
+digraph Correos {
+rankdir=LR;
+node [shape=box, fontsize=10];
+// No se encontraron correos para este usuario
+}

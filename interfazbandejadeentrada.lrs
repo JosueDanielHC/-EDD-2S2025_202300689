@@ -1,0 +1,19 @@
+{ This is an automatically generated lazarus resource file }
+
+LazarusResources.Add('TFormInterfazBandejadeEntrada','FORMDATA',[
+  'TPF0'#29'TFormInterfazBandejadeEntrada'#28'FormInterfazBandejadeEntrada'#4'L'
+  +'eft'#3#3#1#6'Height'#3#240#0#3'Top'#2#31#5'Width'#3'@'#1#7'Caption'#6#28'Fo'
+  +'rmInterfazBandejadeEntrada'#12'ClientHeight'#3#240#0#11'ClientWidth'#3'@'#1
+  +#8'OnCreate'#7#10'FormCreate'#0#7'TButton'#5'btnAZ'#4'Left'#2' '#6'Height'#2
+  +#25#3'Top'#2'@'#5'Width'#2'K'#7'Caption'#6#2'AZ'#8'TabOrder'#2#0#7'OnClick'#7
+  +#10'btnAZClick'#0#0#7'TButton'#9'btnVolver'#4'Left'#3#240#0#6'Height'#2#25#3
+  +'Top'#2#8#5'Width'#2'K'#7'Caption'#6#6'Volver'#8'TabOrder'#2#1#7'OnClick'#7
+  +#14'btnVolverClick'#0#0#7'TButton'#11'btnContador'#4'Left'#3#192#0#6'Height'
+  +#2#25#3'Top'#2'@'#5'Width'#2'k'#7'Caption'#6#1'0'#8'TabOrder'#2#2#7'OnClick'
+  +#7#16'btnContadorClick'#0#0#7'TButton'#19'btnBandejadeEntrada'#4'Left'#2'`'#6
+  +'Height'#2'('#3'Top'#2#16#5'Width'#3#139#0#7'Caption'#6#18'Bandeja de Entrad'
+  +'a'#8'TabOrder'#2#3#7'OnClick'#7#24'btnBandejadeEntradaClick'#0#0#8'TListBox'
+  +#8'ListBox1'#4'Left'#2'8'#6'Height'#2'h'#3'Top'#2'h'#5'Width'#3#216#0#10'Ite'
+  +'mHeight'#2#0#8'TabOrder'#2#4#8'TopIndex'#2#255#7'OnClick'#7#13'ListBox1Clic'
+  +'k'#0#0#0
+]);

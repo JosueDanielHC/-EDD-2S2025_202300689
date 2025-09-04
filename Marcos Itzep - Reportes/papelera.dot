@@ -1,0 +1,5 @@
+digraph Papelera {
+rankdir=TB;
+node [shape=box, fontsize=10];
+P1 [label="ID: 100\nRemitente: lgarcia@edd.com\nEstado: Eliminado\nProgramado: No\nAsunto: normalllllito\nFecha: 09/03/2025\nMensaje: como estas?"];
+}

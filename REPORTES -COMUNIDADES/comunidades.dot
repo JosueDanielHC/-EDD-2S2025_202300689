@@ -1,0 +1,21 @@
+digraph Comunidades {
+  rankdir=LR;
+  splines=ortho;
+  node [fontname="Arial"];
+
+  comunidad_3 [label="ORGA\n(ID: 3)", shape=box, style=filled];
+  usuario_3_1 [label="lgarcia@edd.com", shape=oval];
+  comunidad_3 -> usuario_3_1 [minlen=2];
+  comunidad_2 [label="COMPI1\n(ID: 2)", shape=box, style=filled];
+  comunidad_3 -> comunidad_2 [dir=forward];
+  usuario_2_4 [label="mshuttleworth@edd.com", shape=oval];
+  comunidad_2 -> usuario_2_4 [minlen=2];
+  usuario_2_3 [label="gkroah-hartman@edd.com", shape=oval];
+  usuario_2_4 -> usuario_2_3 [minlen=1];
+  usuario_2_2 [label="mitzep@edd.com", shape=oval];
+  usuario_2_3 -> usuario_2_2 [minlen=1];
+  comunidad_1 [label="EDD\n(ID: 1)", shape=box, style=filled];
+  comunidad_2 -> comunidad_1 [dir=forward];
+  usuario_1_1 [label="lgarcia@edd.com", shape=oval];
+  comunidad_1 -> usuario_1_1 [minlen=2];
+}
